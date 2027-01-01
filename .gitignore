@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# PyInstaller (MOTOR.spec is kept on purpose)
+build/
+dist/
+*.exe
+*.pkg
+*.toc
+
+# Arduino
+*.hex
+*.elf
+*.eep
+
+# VS Code and OS
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Files written at run time. importa_csv.sce contains absolute local paths.
+importa_csv.sce
+salida_scilab.csv
+salida_identificacion.csv
+data_experimento.csv
+data_experimento_scilab.csv
+datos_experimento.csv
+*.bak
+
+# Thesis document and MATLAB files
+*.m
+*.mdl
+*.fig
+*.slx
+*.pdf
